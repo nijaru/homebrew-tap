@@ -20,14 +20,12 @@ class Sy < Formula
   end
 
   def install
-    if File.exist?("sy") && File.exist?("sy-remote")
-      # Prebuilt binaries (Apple Silicon)
+    if File.file?("sy")
       bin.install "sy"
-      bin.install "sy-remote"
+      # The 0.4 tarball still uses a separate SSH helper.
+      bin.install "sy-remote" if File.file?("sy-remote")
     else
-      # Build from source (Intel Mac)
       system "cargo", "install", *std_cargo_args
-      bin.install "target/release/sy-remote" if File.exist?("target/release/sy-remote")
     end
   end
 
@@ -36,12 +34,12 @@ class Sy < Formula
     system bin/"sy", "--version"
 
     # Test that sy can display help
-    assert_match "Modern rsync alternative", shell_output("#{bin}/sy --help")
+    assert_match "--dry-run", shell_output("#{bin}/sy --help")
 
     # Test local sync
     (testpath/"source").mkpath
     (testpath/"source/test.txt").write("test content")
-    system bin/"sy", testpath/"source", testpath/"dest"
+    system bin/"sy", "#{testpath}/source/", testpath/"dest"
     assert_predicate testpath/"dest/test.txt", :exist?
     assert_equal "test content", (testpath/"dest/test.txt").read
   end

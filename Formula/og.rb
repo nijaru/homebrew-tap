@@ -1,8 +1,8 @@
 class Og < Formula
-  desc "Semantic code search — multi-vector embeddings + BM25"
+  desc "Local semantic code search — keywords and static embeddings"
   homepage "https://github.com/nijaru/omengrep"
-  url "https://github.com/nijaru/omengrep/releases/download/v0.0.3/og-aarch64-apple-darwin.tar.gz"
-  sha256 "b323bebf926abd7a65002325340d3a32a1193fba25af0ed173730e30c914bd98"
+  url "https://github.com/nijaru/omengrep/releases/download/v0.0.4/og-aarch64-apple-darwin.tar.gz"
+  sha256 "535338ccd5fc36c253f9b2ae9fca5dbd6ab65f46290376f0588b1d12e9ba98e4"
   license "MIT"
 
   depends_on arch: :arm64

@@ -1,20 +1,20 @@
 class Sy < Formula
   desc "Modern rsync alternative - Fast, parallel file synchronization"
   homepage "https://github.com/nijaru/sy"
-  version "0.7.0"
+  version "0.7.1"
   license "MIT"
   head "https://github.com/nijaru/sy.git", branch: "main"
 
   on_macos do
     on_arm do
-      url "https://github.com/nijaru/sy/releases/download/v0.7.0/sy-aarch64-apple-darwin.tar.gz"
-      sha256 "1e06a3b1204c3e5864b8c2c31eb081ba402f3d46bfb7e3f3ba1d41c32815328d"
+      url "https://github.com/nijaru/sy/releases/download/v0.7.1/sy-aarch64-apple-darwin.tar.gz"
+      sha256 "77850fcde932feb1bbc2d7c8958ad2764f4da2757f2ebfcce1da313c16799ea9"
     end
 
     on_intel do
       # No prebuilt binary for Intel yet - build from source
-      url "https://github.com/nijaru/sy/archive/refs/tags/v0.7.0.tar.gz"
-      sha256 "6a35f60e209adc335c424b579af55a69ce10817ed21981f72441523cea31ecd3"
+      url "https://github.com/nijaru/sy/archive/refs/tags/v0.7.1.tar.gz"
+      sha256 "df6b3f9df45ec2c4ff43b166553253c898e664b65abc1a64e9326c9e65369222"
       depends_on "rust" => :build
     end
   end

@@ -1,32 +1,32 @@
 class Jb < Formula
   desc "Background job manager for AI agents"
   homepage "https://github.com/nijaru/jb"
-  version "0.0.17"
+  version "0.0.18"
   license "MIT"
   head "https://github.com/nijaru/jb.git", branch: "main"
 
   on_macos do
     on_arm do
-      url "https://github.com/nijaru/jb/releases/download/v0.0.17/jb-aarch64-apple-darwin.tar.gz"
-      sha256 "ed1bf37dadd751173e71fb48862f6589244d9b88f01f438639a8f4a1f43dd226"
+      url "https://github.com/nijaru/jb/releases/download/v0.0.18/jb-aarch64-apple-darwin.tar.gz"
+      sha256 "6f7a6568abdda7c5026673889ec08778c38c2d478e45c9dce3cbc54e4c8d1459"
     end
 
     on_intel do
-      url "https://github.com/nijaru/jb/archive/refs/tags/v0.0.17.tar.gz"
-      sha256 "ee2e9faedaab41bceaf3463aaca8486ec81f1aa8cd4ffffc8ca646df1bb2902f"
+      url "https://github.com/nijaru/jb/archive/refs/tags/v0.0.18.tar.gz"
+      sha256 "18b695fc66ba3604b4798821359679c8aff5fc0b6d8be3110cf3806c98752713"
       depends_on "rust" => :build
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/nijaru/jb/releases/download/v0.0.17/jb-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "b58d9eb78998f7a83efd65575a0d140025135139521ea75c5be76da13afe876d"
+      url "https://github.com/nijaru/jb/releases/download/v0.0.18/jb-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "7daac109e9ec2cfc36634077723b0b4fb71807deb01d6a6a629078d6b44ce911"
     end
 
     on_intel do
-      url "https://github.com/nijaru/jb/releases/download/v0.0.17/jb-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "f72a846ddec292387cd033299fdf8064761b321ab9aa32a7a4e89cd04baad72a"
+      url "https://github.com/nijaru/jb/releases/download/v0.0.18/jb-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "fe318eaf764281b7681af3b42b382fd2f6177379d53bec6ae967c2373186564b"
     end
   end
 

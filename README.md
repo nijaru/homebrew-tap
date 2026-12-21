@@ -8,6 +8,8 @@ Personal Homebrew tap for my tools.
 brew tap nijaru/tap
 ```
 
+[Release automation and adding formulae](AUTOMATION.md)
+
 ## Tools
 
 | Formula | Description                                                      |
@@ -16,6 +18,7 @@ brew tap nijaru/tap
 | `jb`    | Background job manager for AI agents                             |
 | `stop`  | Terminal system monitor for Linux and macOS                      |
 | `sy`    | Modern rsync alternative — fast, parallel file synchronization   |
+| `tk`    | Git-friendly task tracker                                        |
 
 ```bash
 brew install nijaru/tap/<formula>

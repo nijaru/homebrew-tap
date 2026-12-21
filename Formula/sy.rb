@@ -7,13 +7,13 @@ class Sy < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/nijaru/sy/releases/download/v0.7.2/sy-aarch64-apple-darwin.tar.gz"
+      url "https://github.com/nijaru/sy/releases/download/v#{version}/sy-aarch64-apple-darwin.tar.gz"
       sha256 "0d1e6dc0f8d22d43e036d501c8c07759838a7c74546c36b26afb7f5ff9fcb5b4"
     end
 
     on_intel do
       # No prebuilt binary for Intel yet - build from source
-      url "https://github.com/nijaru/sy/archive/refs/tags/v0.7.2.tar.gz"
+      url "https://github.com/nijaru/sy/archive/refs/tags/v#{version}.tar.gz"
       sha256 "850df90060c4e6239161767e8079e166d30f0bd81ab8f7de8370f4bd89fa0d64"
       depends_on "rust" => :build
     end

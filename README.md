@@ -8,14 +8,6 @@ Personal Homebrew tap for my tools.
 brew tap nijaru/tap
 ```
 
-## Casks
-
-[Cue](https://github.com/nijaru/cue) — offline dictation for Apple Silicon Macs. Includes the `cue` CLI.
-
-```bash
-brew install --cask nijaru/tap/cue
-```
-
 ## Tools
 
 | Formula | Description                                                      |

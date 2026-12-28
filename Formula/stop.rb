@@ -1,26 +1,26 @@
 class Stop < Formula
   desc "Terminal system monitor for Linux and macOS"
   homepage "https://github.com/nijaru/stop"
-  version "0.1.18"
+  version "0.1.19"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/nijaru/stop/releases/download/v#{version}/stop-aarch64-apple-darwin.tar.gz"
-      sha256 "19b9de08b13cddacffaf94c681bc047e31f3176f2f292a126d8e2893f4cf113e"
+      sha256 "66116cf05e0b06839d91935d313fa64acadd18e6bf49b4c4cd4fc6bb3cdc1eec"
     else
       url "https://github.com/nijaru/stop/releases/download/v#{version}/stop-x86_64-apple-darwin.tar.gz"
-      sha256 "19cbf449c1fc94c590f7cdb4a2d14376d91a4354b4759c6195372b5a6952dbee"
+      sha256 "5dd1b5f1ecc6d323a6552a18dd81353f34fff4a1694089c0d82bc7316cbfe9b4"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/nijaru/stop/releases/download/v#{version}/stop-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "5aff9d540de6f7597ff8af0d9e4c5c68e15f8f7301419ec47c7fc02c185de933"
+      sha256 "9df5b2a0d6235663f1f539184fe22226f3281af939d2d43e88e6dc3176bc18d4"
     else
       url "https://github.com/nijaru/stop/releases/download/v#{version}/stop-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "cf6750b743658e0bd4fea0a72f21671791f68552f83532f47f2b449fb29ad4dd"
+      sha256 "3e7dde7e5e0ba16dddf577f829b28d6821a2a3eb38ee2ed55966adeba91c0e13"
     end
   end
 
